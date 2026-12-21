@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/s9_frontend2_lucianofavreau/static/css/main.a489a61e.css",
+    "main.js": "/s9_frontend2_lucianofavreau/static/js/main.c70d0331.js",
+    "static/js/137.03860e2f.chunk.js": "/s9_frontend2_lucianofavreau/static/js/137.03860e2f.chunk.js",
+    "static/js/502.d6cb7066.chunk.js": "/s9_frontend2_lucianofavreau/static/js/502.d6cb7066.chunk.js",
+    "static/js/797.b60cf7dc.chunk.js": "/s9_frontend2_lucianofavreau/static/js/797.b60cf7dc.chunk.js",
+    "static/media/montserrat-latin-ext-wght-normal.woff2": "/s9_frontend2_lucianofavreau/static/media/montserrat-latin-ext-wght-normal.c61240454c8883633374.woff2",
+    "static/media/montserrat-latin-wght-normal.woff2": "/s9_frontend2_lucianofavreau/static/media/montserrat-latin-wght-normal.5f4052846f75256f4d95.woff2",
+    "static/media/montserrat-cyrillic-ext-wght-normal.woff2": "/s9_frontend2_lucianofavreau/static/media/montserrat-cyrillic-ext-wght-normal.f12ba8e0d8b3419efb63.woff2",
+    "static/media/montserrat-cyrillic-wght-normal.woff2": "/s9_frontend2_lucianofavreau/static/media/montserrat-cyrillic-wght-normal.9507a36eaca4874a0d97.woff2",
+    "static/media/montserrat-vietnamese-wght-normal.woff2": "/s9_frontend2_lucianofavreau/static/media/montserrat-vietnamese-wght-normal.fb10371c5006262c0e68.woff2",
+    "index.html": "/s9_frontend2_lucianofavreau/index.html",
+    "main.a489a61e.css.map": "/s9_frontend2_lucianofavreau/static/css/main.a489a61e.css.map",
+    "main.c70d0331.js.map": "/s9_frontend2_lucianofavreau/static/js/main.c70d0331.js.map",
+    "137.03860e2f.chunk.js.map": "/s9_frontend2_lucianofavreau/static/js/137.03860e2f.chunk.js.map",
+    "502.d6cb7066.chunk.js.map": "/s9_frontend2_lucianofavreau/static/js/502.d6cb7066.chunk.js.map",
+    "797.b60cf7dc.chunk.js.map": "/s9_frontend2_lucianofavreau/static/js/797.b60cf7dc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a489a61e.css",
+    "static/js/main.c70d0331.js"
+  ]
+}
