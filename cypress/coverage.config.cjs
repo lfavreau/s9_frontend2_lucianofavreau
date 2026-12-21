@@ -20,7 +20,7 @@ module.exports = defineConfig({
 
       on('after:run', () => {
         const context = createContext({
-          dir: path.resolve('coverage/e2e'),
+          dir: path.resolve(__dirname, '..', 'coverage', 'e2e'),
           coverageMap
         });
         for (const type of ['html', 'json-summary', 'text-summary', 'json']) {
